@@ -166,7 +166,9 @@ function drawCard(){
  if(line)lines.push(line);
  lines.slice(0,5).forEach((l,i)=>ctx.fillText(l,540,830+i*65));
  ctx.font="bold 65px Arial";
- ctx.fillText(document.getElementById("name").value,540,1210);
+ ctx.font="bold 28px Arial";
+ctx.fillStyle="#f7d77a";
+ctx.fillText("Made with ♥ JEEVAN DIGITAL CREATIONS",540,1290);
  return canvas;
 }
 
