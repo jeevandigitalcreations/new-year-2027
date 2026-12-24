@@ -1,186 +1,210 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy New Year 2027 | Jeevan Digital Creations</title>
+<title>Jeevan Digital Creations | New Year 2027</title>
 <style>
 *{box-sizing:border-box}
 body{
- margin:0;padding:20px;
+ margin:0;padding:20px 14px;
  font-family:Arial,sans-serif;
- color:white;text-align:center;
- background:linear-gradient(135deg,#10051f,#251044,#080818);
- min-height:100vh;
+ background:linear-gradient(135deg,#10152f,#27204c,#10152f);
+ color:white;text-align:center
 }
-h1{color:#ffd875;font-size:27px}
-.brand{color:#ffd875;font-weight:bold;letter-spacing:2px}
-.tagline{font-size:12px;color:#ddd;margin-top:6px}
+header{margin:10px auto 22px}
+header h2{font-size:23px;letter-spacing:2px;margin:5px}
+header p{color:#d8c99b;font-size:12px;letter-spacing:2px}
 .container{max-width:520px;margin:auto}
+h1{font-size:27px;color:#ffd978}
+.controls{
+ background:#fff;color:#222;padding:18px;
+ border-radius:16px;margin-bottom:20px;text-align:left
+}
+label{font-weight:bold;display:block;margin:10px 0 6px}
 input,textarea{
- width:100%;padding:13px;margin:8px 0;
- border-radius:10px;border:1px solid #d7b65d;
- background:#170f29;color:white;font-size:16px;
+ width:100%;padding:12px;border:1px solid #ccc;
+ border-radius:9px;font-size:16px
 }
-button{
- padding:13px 18px;margin:7px;border:0;
- border-radius:25px;background:linear-gradient(90deg,#f5c85b,#fff0ad);
- color:#241331;font-weight:bold;font-size:15px;
- cursor:pointer;
+textarea{height:85px;resize:vertical}
+.plans{display:flex;gap:10px;margin:15px 0}
+.plan{
+ flex:1;padding:13px 5px;border:2px solid #d7b45c;
+ border-radius:12px;background:#fff;color:#222;
+ font-weight:bold;cursor:pointer
 }
+.plan.active{background:#ffe4a1}
 .card{
  position:relative;overflow:hidden;
- margin:22px auto;padding:35px 18px;
- min-height:370px;border:3px solid #e9c66c;
- border-radius:20px;
- background:radial-gradient(circle at top,#56316d,#170b2b 65%,#080817);
- box-shadow:0 0 25px #d7a83b55;
+ min-height:390px;padding:35px 18px;
+ border:5px solid #f7d77b;border-radius:22px;
+ background:radial-gradient(circle at top,#274d8a,#10152f 65%);
+ box-shadow:0 12px 35px #0008;
  display:flex;flex-direction:column;
- align-items:center;justify-content:center;
+ justify-content:center;align-items:center
 }
 .card:before,.card:after{
  content:"✦  ✧  ✦  ✧  ✦";
- color:#ffdc79;font-size:23px;
- letter-spacing:10px;animation:twinkle 2s infinite alternate;
+ position:absolute;color:#ffe7a0;
+ font-size:22px;letter-spacing:13px;
+ animation:twinkle 2s infinite alternate
 }
-@keyframes twinkle{from{opacity:.35}to{opacity:1}}
-.year{
- font-size:clamp(48px,12vw,72px);
- font-weight:900;color:#ffdf86;
- text-shadow:0 0 18px #f8bd48;
- margin:12px 0;
+.card:before{top:15px}
+.card:after{bottom:15px}
+@keyframes twinkle{from{opacity:.3}to{opacity:1}}
+.year{font-size:65px;font-weight:bold;color:#ffdf83;
+ text-shadow:0 3px 15px #ffb000}
+.card h2{font-size:29px;color:#fff2c8;margin:12px 0}
+.card .greeting{font-size:19px;line-height:1.7;color:white;
+ white-space:pre-wrap;overflow-wrap:anywhere}
+.card .name{font-size:24px;color:#ffe18a;margin-top:22px}
+.brand{font-size:10px;letter-spacing:2px;color:#e8d6a1;
+ margin-top:28px}
+.premium{
+ background:radial-gradient(circle at top,#8c5a17,#2a160b 70%);
+ border-color:#ffe19a;
+ box-shadow:0 12px 35px #d79b3155
 }
-.card h2{font-size:27px;color:#fff1c4;margin:8px}
-.card p{font-size:18px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}
-.card .from{color:#ffdc79;font-size:20px;font-weight:bold}
-.card .brandname{font-size:13px;letter-spacing:2px;color:#ffdf86;margin-top:22px}
-.buttons{margin:15px 0}
-footer{font-size:12px;color:#c8bdd7;margin:25px 0}
+.premium .year{color:#ffe5a0;text-shadow:0 0 20px #ffca55}
+.premium .greeting{color:#fff2d6}
+.premium .name{color:#ffe6a3}
+.premium .brand{color:#f5d99a}
+.note{font-size:12px;color:#ffe2a0;margin:10px}
+button{
+ border:0;border-radius:10px;padding:13px 17px;
+ font-size:15px;font-weight:bold;cursor:pointer;
+ margin:5px;background:#f5cf70;color:#241600
+}
+.actions{margin:18px 0}
+footer{font-size:12px;color:#c9c5d9;margin:25px 0 8px}
 </style>
 </head>
 <body>
+<header>
+<h2>JEEVAN DIGITAL CREATIONS</h2>
+<p>YOUR MEMORIES, OUR CREATIVITY</p>
+</header>
+
 <div class="container">
+<h1>🎉 New Year 2027 🎉</h1>
 
-<div class="brand">JEEVAN DIGITAL CREATIONS</div>
-<div class="tagline">YOUR MEMORIES, OUR CREATIVITY</div>
+<div class="controls">
+<label>अपना नाम लिखें</label>
+<input id="name" maxlength="35" value="आपका नाम" oninput="updateCard()">
 
-<h1>✨ New Year 2027 Greeting Card ✨</h1>
-<p>अपना नाम और शुभकामना संदेश लिखकर कार्ड बनाइए।</p>
+<label>अपना शुभकामना संदेश लिखें</label>
+<textarea id="message" maxlength="300" oninput="updateCard()">नववर्ष 2027 की हार्दिक शुभकामनाएं!
+आपका जीवन खुशियों, सफलता और प्रेम से भर जाए।</textarea>
 
-<input id="name" type="text" placeholder="अपना नाम लिखें" value="आपका नाम">
-<textarea id="message" rows="3" placeholder="अपना शुभकामना संदेश लिखें">नया साल आपके जीवन में खुशियाँ, सफलता और नई उम्मीदें लेकर आए। आपको और आपके परिवार को नववर्ष 2027 की हार्दिक शुभकामनाएँ!</textarea>
+<label>अपना कार्ड चुनें</label>
+<div class="plans">
+<button class="plan active" id="freeBtn" onclick="choosePlan('free')">
+FREE CARD
+</button>
+<button class="plan" id="premiumBtn" onclick="choosePlan('premium')">
+PREMIUM CARD
+</button>
+</div>
+</div>
 
-<div class="card" id="card">
-<h2>HAPPY NEW YEAR</h2>
+<div class="card" id="greetingCard">
+<div style="font-size:20px;color:#ffe6a1">✨ HAPPY NEW YEAR ✨</div>
 <div class="year">2027</div>
-<p id="showMessage">नया साल आपके जीवन में खुशियाँ, सफलता और नई उम्मीदें लेकर आए।</p>
-<div class="from">❤️ <span id="showName">आपका नाम</span> ❤️</div>
-<div class="brandname">JEEVAN DIGITAL CREATIONS</div>
-<div class="tagline">YOUR MEMORIES, OUR CREATIVITY</div>
+<h2>नववर्ष की शुभकामनाएं</h2>
+<div class="greeting" id="showMessage"></div>
+<div class="name" id="showName"></div>
+<div class="brand">JEEVAN DIGITAL CREATIONS</div>
 </div>
 
-<div class="buttons">
+<div class="note" id="premiumNote"></div>
+
+<div class="actions">
 <button onclick="downloadCard()">⬇ Download PNG</button>
-<button onclick="shareCard()">📲 Share Greeting</button>
+<button onclick="shareWhatsApp()">WhatsApp Share</button>
 </div>
 
-<footer>Made with ❤️ by JEEVAN DIGITAL CREATIONS</footer>
+<footer>
+© 2027 JEEVAN DIGITAL CREATIONS<br>
+Made with ❤️
+</footer>
 </div>
 
 <script>
-const nameInput=document.getElementById("name");
-const messageInput=document.getElementById("message");
+let selectedPlan='free';
 
 function updateCard(){
- document.getElementById("showName").textContent=nameInput.value.trim()||"आपका नाम";
- document.getElementById("showMessage").textContent=messageInput.value;
+ document.getElementById('showName').textContent=
+ document.getElementById('name').value;
+ document.getElementById('showMessage').textContent=
+ document.getElementById('message').value;
 }
-nameInput.addEventListener("input",updateCard);
-messageInput.addEventListener("input",updateCard);
+
+function choosePlan(plan){
+ selectedPlan=plan;
+ const card=document.getElementById('greetingCard');
+ card.classList.toggle('premium',plan==='premium');
+ document.getElementById('freeBtn').classList.toggle('active',plan==='free');
+ document.getElementById('premiumBtn').classList.toggle('active',plan==='premium');
+ document.getElementById('premiumNote').textContent=
+ plan==='premium'?'ROYAL PREMIUM DESIGN PREVIEW — Payment facility coming soon.':'';
+}
 
 function downloadCard(){
- const name=nameInput.value.trim()||"आपका नाम";
- const message=messageInput.value;
- const canvas=document.createElement("canvas");
- canvas.width=1080;
- canvas.height=1350;
- const ctx=canvas.getContext("2d");
+ const name=document.getElementById('name').value;
+ const message=document.getElementById('message').value;
+ const premium=selectedPlan==='premium';
+ const canvas=document.createElement('canvas');
+ canvas.width=1080;canvas.height=1350;
+ const ctx=canvas.getContext('2d');
 
- const bg=ctx.createLinearGradient(0,0,1080,1350);
- bg.addColorStop(0,"#56316d");
- bg.addColorStop(.55,"#170b2b");
- bg.addColorStop(1,"#080817");
- ctx.fillStyle=bg;
- ctx.fillRect(0,0,1080,1350);
+ const gradient=ctx.createLinearGradient(0,0,1080,1350);
+ if(premium){
+  gradient.addColorStop(0,'#9a681e');
+  gradient.addColorStop(1,'#211006');
+ }else{
+  gradient.addColorStop(0,'#274d8a');
+  gradient.addColorStop(1,'#10152f');
+ }
+ ctx.fillStyle=gradient;ctx.fillRect(0,0,1080,1350);
+ ctx.strokeStyle='#f7d77b';ctx.lineWidth=18;
+ ctx.strokeRect(30,30,1020,1290);
+ ctx.textAlign='center';
+ ctx.fillStyle='#ffe5a0';ctx.font='bold 48px Arial';
+ ctx.fillText('✦ HAPPY NEW YEAR ✦',540,230);
+ ctx.fillStyle='#ffdf83';ctx.font='bold 190px Arial';
+ ctx.fillText('2027',540,460);
+ ctx.fillStyle='#fff2c8';ctx.font='bold 65px Arial';
+ ctx.fillText('नववर्ष की शुभकामनाएं',540,590);
 
- ctx.strokeStyle="#e9c66c";
- ctx.lineWidth=12;
- ctx.strokeRect(35,35,1010,1280);
- ctx.strokeStyle="#e9c66c";
- ctx.lineWidth=3;
- ctx.strokeRect(55,55,970,1240);
-
- ctx.textAlign="center";
- ctx.fillStyle="#ffdf86";
- ctx.font="bold 48px Arial";
- ctx.fillText("JEEVAN DIGITAL CREATIONS",540,150);
-
- ctx.fillStyle="#ffffff";
- ctx.font="bold 76px Arial";
- ctx.fillText("HAPPY NEW YEAR",540,390);
-
- ctx.fillStyle="#ffdf86";
- ctx.font="bold 210px Arial";
- ctx.shadowColor="#f8bd48";
- ctx.shadowBlur=30;
- ctx.fillText("2027",540,650);
- ctx.shadowBlur=0;
-
- ctx.fillStyle="#fff1c4";
- ctx.font="38px Arial";
+ ctx.fillStyle='white';ctx.font='42px Arial';
  const words=message.split(/\s+/);
- let lines=[],line="";
+ let lines=[],line='';
  words.forEach(word=>{
-   let test=line?line+" "+word:word;
-   if(ctx.measureText(test).width>850 && line){
-     lines.push(line);line=word;
-   }else line=test;
+  let test=line?line+' '+word:word;
+  if(ctx.measureText(test).width>850&&line){
+   lines.push(line);line=word;
+  }else line=test;
  });
  if(line)lines.push(line);
- let y=790;
- lines.slice(0,5).forEach(l=>{
-   ctx.fillText(l,540,y);y+=58;
- });
+ lines.slice(0,6).forEach((l,i)=>ctx.fillText(l,540,700+i*65));
 
- ctx.fillStyle="#ffdc79";
- ctx.font="bold 48px Arial";
- ctx.fillText("❤️ "+name+" ❤️",540,1100);
+ ctx.fillStyle='#ffe18a';ctx.font='bold 55px Arial';
+ ctx.fillText(name,540,1130);
+ ctx.fillStyle='#e8d6a1';ctx.font='25px Arial';
+ ctx.fillText('JEEVAN DIGITAL CREATIONS',540,1230);
 
- ctx.font="28px Arial";
- ctx.fillText("YOUR MEMORIES, OUR CREATIVITY",540,1200);
-
- const link=document.createElement("a");
- link.download="Jeevan-New-Year-2027.png";
- link.href=canvas.toDataURL("image/png");
+ const link=document.createElement('a');
+ link.download='New-Year-2027-Greeting.png';
+ link.href=canvas.toDataURL('image/png');
  link.click();
 }
 
-async function shareCard(){
- const name=nameInput.value.trim()||"आपका नाम";
- const message=messageInput.value;
- const text="🎉 Happy New Year 2027 🎉\n\n"+message+"\n\n❤️ "+name+"\n\nJEEVAN DIGITAL CREATIONS\nYour Memories, Our Creativity.";
- if(navigator.share){
-   try{
-     await navigator.share({title:"Happy New Year 2027",text:text});
-   }catch(e){}
- }else{
-   try{
-     await navigator.clipboard.writeText(text);
-     alert("शुभकामना संदेश कॉपी हो गया। अब WhatsApp पर भेज सकते हैं।");
-   }catch(e){
-     alert(text);
-   }
- }
+function shareWhatsApp(){
+ const name=document.getElementById('name').value;
+ const message=document.getElementById('message').value;
+ const text='🎉 Happy New Year 2027 🎉\n\n'+message+
+ '\n\n— '+name+'\nJEEVAN DIGITAL CREATIONS';
+ window.open('https://wa.me/?text='+encodeURIComponent(text),'_blank');
 }
 updateCard();
 </script>
