@@ -4,192 +4,450 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>JEEVAN DIGITAL CREATIONS | New Year 2027</title>
+
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#07152d;color:#fff;font-family:Arial,sans-serif;padding:18px}
-header{text-align:center;padding:18px 5px}
-header h1{font-size:25px;color:#f6d77a;margin:5px}
-header p{color:#ddd;margin:8px}
-.container{max-width:650px;margin:auto}
-.panel{background:#fff;color:#17213b;border-radius:18px;padding:20px;margin:15px 0}
-label{display:block;font-weight:bold;margin:12px 0 6px}
-input,textarea{width:100%;padding:12px;border:1px solid #bbb;border-radius:9px;font-size:16px}
-textarea{min-height:85px;resize:vertical}
-.plans{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.plan{border:2px solid #ddd;border-radius:12px;padding:13px;text-align:center;cursor:pointer;background:#fff;color:#17213b}
-.plan.selected{border-color:#d3a52e;background:#fff8df}
-.plan strong{display:block;font-size:18px;margin-bottom:5px}
-.plan small{color:#555}
-.preview-title{text-align:center;color:#17213b;margin:5px 0 15px}
-.card{min-height:390px;border-radius:18px;padding:35px 18px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden}
-.card h2{font-size:30px;margin:8px}
-.card .year{font-size:65px;font-weight:bold;margin:5px}
-.card .wish{font-size:19px;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere}
-.card .name{font-size:25px;margin-top:25px;font-weight:bold;overflow-wrap:anywhere}
-.card .ornament{font-size:30px;margin:10px}
-.free{background:linear-gradient(145deg,#103b75,#07152d);border:3px solid #9bcaff;color:white}
-.basic{background:linear-gradient(145deg,#174e89,#061a38);border:4px solid #b9d9ff;color:white}
-.royal{background:linear-gradient(145deg,#3c2608,#a87920,#211406);border:5px solid #f7d77a;color:#fff3c2}
-.luxury{background:radial-gradient(circle at top,#594016,#080d23 70%);border:5px double #ffe08a;color:#ffe9a8}
-.card:before,.card:after{content:"✦  ✧  ✦  ✧  ✦";position:absolute;left:0;right:0;color:#f8d77c;opacity:.65;font-size:20px;letter-spacing:10px}
-.card:before{top:12px}.card:after{bottom:12px}
-button{border:0;border-radius:10px;padding:14px 17px;font-size:16px;font-weight:bold;cursor:pointer}
-.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:15px}
-.download{background:#d9ad43;color:#17213b}
-.share{background:#168b51;color:white}
-.note{text-align:center;color:#555;font-size:13px;margin-top:12px}
-footer{text-align:center;color:#c8d1df;padding:22px 5px;font-size:13px}
-@media(max-width:400px){.plans{grid-template-columns:1fr}.card{min-height:350px}.card .year{font-size:54px}}
+body{
+ margin:0;
+ font-family:Arial,"Noto Sans Devanagari",sans-serif;
+ background:#090d1b;
+ color:white;
+ text-align:center;
+}
+header{
+ padding:25px 12px;
+ background:linear-gradient(120deg,#101a35,#26365d,#101a35);
+ border-bottom:2px solid #d9b65e;
+}
+header h1{
+ color:#f7d77a;
+ margin:0;
+ font-size:25px;
+ letter-spacing:1px;
+}
+header p{margin:8px 0 0;color:#eee;font-size:13px}
+.container{max-width:900px;margin:auto;padding:18px 12px}
+h2{color:#f7d77a;margin-top:12px}
+.input-box{
+ background:#151d32;
+ padding:18px;
+ border-radius:14px;
+ margin-bottom:18px;
+ border:1px solid #b99a50;
+}
+input,textarea{
+ width:100%;
+ padding:13px;
+ margin:7px 0;
+ border:1px solid #b99a50;
+ border-radius:8px;
+ font-size:16px;
+ background:#fff;
+ color:#222;
+}
+textarea{height:85px;resize:vertical}
+.designs{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:10px;
+ margin:15px 0;
+}
+.design{
+ padding:15px 5px;
+ border:1px solid #b99a50;
+ border-radius:10px;
+ background:#17213a;
+ color:white;
+ cursor:pointer;
+ font-weight:bold;
+}
+.design.active{
+ background:#d9b65e;
+ color:#111;
+ box-shadow:0 0 15px #d9b65e;
+}
+#cardCanvas{
+ display:block;
+ width:100%;
+ max-width:430px;
+ height:auto;
+ margin:15px auto;
+ border-radius:8px;
+ box-shadow:0 0 25px #000;
+}
+.buttons{
+ display:flex;
+ flex-wrap:wrap;
+ justify-content:center;
+ gap:10px;
+ margin:18px 0;
+}
+button{
+ border:0;
+ padding:14px 19px;
+ border-radius:9px;
+ font-size:15px;
+ font-weight:bold;
+ cursor:pointer;
+}
+.download{background:#d9b65e;color:#111}
+.whatsapp{background:#20c766;color:white}
+.note{
+ color:#ddd;
+ font-size:13px;
+ line-height:1.6;
+ background:#151d32;
+ padding:13px;
+ border-radius:10px;
+ margin-top:18px;
+}
+footer{
+ margin-top:30px;
+ padding:20px 10px;
+ background:#10182b;
+ border-top:1px solid #b99a50;
+ color:#d9b65e;
+ font-size:13px;
+}
 </style>
 </head>
+
 <body>
+
 <header>
-<h1>JEEVAN DIGITAL CREATIONS</h1>
-<p>YOUR MEMORIES, OUR CREATIVITY.</p>
-<h2>✨ NEW YEAR 2027 ✨</h2>
+ <h1>JEEVAN DIGITAL CREATIONS</h1>
+ <p>YOUR MEMORIES, OUR CREATIVITY.</p>
 </header>
 
-<main class="container">
-<section class="panel">
-<h2>अपना Greeting Card बनाएं</h2>
+<div class="container">
 
-<label for="name">अपना नाम लिखें</label>
-<input id="name" maxlength="35" placeholder="अपना नाम लिखें" value="आपका नाम">
+<h2>🎆 NEW YEAR 2027 🎆</h2>
+<p>अपने नाम से खूबसूरत शुभकामना कार्ड बनाएं</p>
 
-<label for="message">अपना शुभकामना संदेश लिखें</label>
-<textarea id="message" maxlength="300">नया साल आपके जीवन में सुख, शांति और सफलता लेकर आए। नववर्ष 2027 की हार्दिक शुभकामनाएं!</textarea>
+<div class="input-box">
+ <input id="name" type="text" placeholder="अपना नाम लिखें" value="Jeevan">
+ <textarea id="message" placeholder="अपना शुभकामना संदेश लिखें">आपको और आपके परिवार को नववर्ष 2027 की हार्दिक शुभकामनाएं। आपका जीवन खुशियों से भरा रहे।</textarea>
+</div>
 
-<h3>अपना कार्ड चुनें</h3>
-<div class="plans">
-<div class="plan selected" data-plan="free" onclick="choosePlan('free')">
-<strong>FREE CARD</strong>₹0<small> मुफ्त डिजाइन</small>
-</div>
-<div class="plan" data-plan="basic" onclick="choosePlan('basic')">
-<strong>PREMIUM BASIC</strong>₹49<small> शानदार डिजाइन</small>
-</div>
-<div class="plan" data-plan="royal" onclick="choosePlan('royal')">
-<strong>PREMIUM ROYAL</strong>₹99<small> रॉयल गोल्ड डिजाइन</small>
-</div>
-<div class="plan" data-plan="luxury" onclick="choosePlan('luxury')">
-<strong>SPECIAL LUXURY</strong>₹149<small> खास लग्जरी डिजाइन</small>
-</div>
-</div>
-<p class="note" id="planNote">Free Card चुना गया है।</p>
-</section>
+<h3 style="color:#f7d77a">अपना कार्ड डिजाइन चुनें</h3>
 
-<section class="panel">
-<h3 class="preview-title">आपके कार्ड का लाइव प्रीव्यू</h3>
-<div id="card" class="card free">
-<div class="ornament">✦ ✧ ✦</div>
-<h2>HAPPY NEW YEAR</h2>
-<div class="year">2027</div>
-<div class="ornament">🎉 ✨ 🎉</div>
-<div class="wish" id="showMessage"></div>
-<div class="name" id="showName"></div>
-<div style="font-size:14px;color:#f7d77a;margin-top:35px;">
-Made with ♥ JEEVAN DIGITAL CREATIONS
+<div class="designs">
+ <button class="design active" data-type="free" onclick="choose('free',this)">
+ FREE CARD<br>₹0
+ </button>
+ <button class="design" data-type="basic" onclick="choose('basic',this)">
+ PREMIUM BASIC<br>₹49
+ </button>
+ <button class="design" data-type="royal" onclick="choose('royal',this)">
+ PREMIUM ROYAL<br>₹99
+ </button>
+ <button class="design" data-type="luxury" onclick="choose('luxury',this)">
+ SPECIAL LUXURY<br>₹149
+ </button>
 </div>
+
+<h3 style="color:#f7d77a">✨ LIVE CARD PREVIEW ✨</h3>
+
+<canvas id="cardCanvas" width="1080" height="1350"></canvas>
+
+<div class="buttons">
+ <button class="download" onclick="downloadCard()">⬇ DOWNLOAD PNG</button>
+ <button class="whatsapp" onclick="shareWhatsApp()">🟢 WHATSAPP SHARE</button>
 </div>
-<div class="actions">
-<button class="download" onclick="downloadCard()">⬇ Download PNG</button>
-<button class="share" onclick="shareCard()">WhatsApp Share</button>
+
+<div class="note">
+ <b>Premium Card Payment</b><br>
+ भुगतान सुविधा अभी निर्माणाधीन है।<br>
+ डिजाइन और वेबसाइट की पूरी जांच के बाद ही सुरक्षित भुगतान सुविधा शुरू होगी।
 </div>
-<p class="note">Premium कार्ड का भुगतान विकल्प अभी बंद है।</p>
-</section>
-</main>
+
+</div>
 
 <footer>
-JEEVAN DIGITAL CREATIONS<br>
-YOUR MEMORIES, OUR CREATIVITY.<br>
-© 2027–2028
+ <b>JEEVAN DIGITAL CREATIONS</b><br>
+ YOUR MEMORIES, OUR CREATIVITY.<br><br>
+ © 2027–2028 All Rights Reserved
 </footer>
 
 <script>
-let selectedPlan="free";
-const prices={free:0,basic:49,royal:99,luxury:149};
-const names={free:"Free Card",basic:"Premium Basic",royal:"Premium Royal",luxury:"Special Luxury"};
+const canvas=document.getElementById("cardCanvas");
+const ctx=canvas.getContext("2d");
 
-function updatePreview(){
- document.getElementById("showName").textContent=document.getElementById("name").value;
- document.getElementById("showMessage").textContent=document.getElementById("message").value;
+let selected="free";
+
+const themes={
+ free:{
+  top:"#142d50",bottom:"#071426",
+  gold:"#e8c66b",accent:"#4b8ebd",
+  title:"HAPPY NEW YEAR"
+ },
+ basic:{
+  top:"#073c67",bottom:"#061b37",
+  gold:"#f5d56e",accent:"#35a8db",
+  title:"HAPPY NEW YEAR"
+ },
+ royal:{
+  top:"#604016",bottom:"#170d08",
+  gold:"#ffdc80",accent:"#b58a35",
+  title:"HAPPY NEW YEAR"
+ },
+ luxury:{
+  top:"#171a30",bottom:"#03040c",
+  gold:"#f9d36e",accent:"#a97828",
+  title:"HAPPY NEW YEAR"
+ }
+};
+
+function rand(seed){
+ let x=Math.sin(seed*127.1)*43758.5453;
+ return x-Math.floor(x);
 }
-document.getElementById("name").addEventListener("input",updatePreview);
-document.getElementById("message").addEventListener("input",updatePreview);
 
-function choosePlan(plan){
- selectedPlan=plan;
- document.querySelectorAll(".plan").forEach(el=>{
-  el.classList.toggle("selected",el.dataset.plan===plan);
- });
- const card=document.getElementById("card");
- card.className="card "+plan;
- document.getElementById("planNote").textContent=
- names[plan]+" चुना गया — कीमत ₹"+prices[plan];
+function line(x1,y1,x2,y2,color,width=3){
+ ctx.beginPath();
+ ctx.moveTo(x1,y1);
+ ctx.lineTo(x2,y2);
+ ctx.strokeStyle=color;
+ ctx.lineWidth=width;
+ ctx.stroke();
 }
 
-function drawCard(){
- const canvas=document.createElement("canvas");
- canvas.width=1080;canvas.height=1350;
- const ctx=canvas.getContext("2d");
- const gradients={
- free:["#103b75","#07152d"],
- basic:["#174e89","#061a38"],
- royal:["#a87920","#211406"],
- luxury:["#594016","#080d23"]
- };
- const g=ctx.createLinearGradient(0,0,1080,1350);
- g.addColorStop(0,gradients[selectedPlan][0]);
- g.addColorStop(1,gradients[selectedPlan][1]);
- ctx.fillStyle=g;ctx.fillRect(0,0,1080,1350);
- ctx.strokeStyle="#f7d77a";ctx.lineWidth=12;
- ctx.strokeRect(35,35,1010,1280);
+function fireworks(x,y,r,color){
+ ctx.save();
+ ctx.translate(x,y);
+ ctx.strokeStyle=color;
+ ctx.lineWidth=3;
+ for(let i=0;i<24;i++){
+  let a=(Math.PI*2*i)/24;
+  let inner=r*.22;
+  let outer=r*(.75+rand(i+x)*.25);
+  ctx.beginPath();
+  ctx.moveTo(Math.cos(a)*inner,Math.sin(a)*inner);
+  ctx.lineTo(Math.cos(a)*outer,Math.sin(a)*outer);
+  ctx.stroke();
+  ctx.beginPath();
+  ctx.arc(Math.cos(a)*outer,Math.sin(a)*outer,4,0,Math.PI*2);
+  ctx.fillStyle=color;
+  ctx.fill();
+ }
+ ctx.restore();
+}
+
+function sparkle(x,y,size,color){
+ ctx.save();
+ ctx.translate(x,y);
+ ctx.strokeStyle=color;
+ ctx.lineWidth=3;
+ ctx.beginPath();
+ ctx.moveTo(-size,0);ctx.lineTo(size,0);
+ ctx.moveTo(0,-size);ctx.lineTo(0,size);
+ ctx.moveTo(-size*.55,-size*.55);
+ ctx.lineTo(size*.55,size*.55);
+ ctx.moveTo(size*.55,-size*.55);
+ ctx.lineTo(-size*.55,size*.55);
+ ctx.stroke();
+ ctx.restore();
+}
+
+function drawLights(t){
+ for(let i=0;i<13;i++){
+  let x=65+i*79;
+  let y=90+Math.sin(i*.8)*18;
+  ctx.beginPath();
+  ctx.arc(x,y,12,0,Math.PI*2);
+  ctx.fillStyle=i%2===0?"#ffd76d":"#f4a85b";
+  ctx.shadowColor=ctx.fillStyle;
+  ctx.shadowBlur=18;
+  ctx.fill();
+  ctx.shadowBlur=0;
+ }
+}
+
+function ornament(x,y,r,color){
+ ctx.save();
+ ctx.translate(x,y);
+ ctx.strokeStyle=color;
+ ctx.lineWidth=3;
+ for(let i=0;i<12;i++){
+  ctx.rotate(Math.PI/6);
+  ctx.beginPath();
+  ctx.ellipse(0,-r*.48,r*.17,r*.43,0,0,Math.PI*2);
+  ctx.stroke();
+ }
+ ctx.beginPath();
+ ctx.arc(0,0,r*.18,0,Math.PI*2);
+ ctx.stroke();
+ ctx.beginPath();
+ ctx.arc(0,0,r,0,Math.PI*2);
+ ctx.stroke();
+ ctx.restore();
+}
+
+function draw(){
+ const theme=themes[selected];
+ const w=1080,h=1350;
+ const name=document.getElementById("name").value.trim()||"आपका नाम";
+ const message=document.getElementById("message").value.trim()||
+ "आपको नववर्ष 2027 की हार्दिक शुभकामनाएं।";
+
+ ctx.clearRect(0,0,w,h);
+
+ // Background
+ let bg=ctx.createLinearGradient(0,0,w,h);
+ bg.addColorStop(0,theme.top);
+ bg.addColorStop(1,theme.bottom);
+ ctx.fillStyle=bg;
+ ctx.fillRect(0,0,w,h);
+
+ // Background glow
+ let glow=ctx.createRadialGradient(540,570,30,540,570,650);
+ glow.addColorStop(0,"rgba(255,210,100,.16)");
+ glow.addColorStop(1,"rgba(0,0,0,0)");
+ ctx.fillStyle=glow;
+ ctx.fillRect(0,0,w,h);
+
+ // Border
+ ctx.strokeStyle=theme.gold;
+ ctx.lineWidth=12;
+ ctx.strokeRect(28,28,1024,1294);
+ ctx.strokeStyle="rgba(255,225,145,.65)";
+ ctx.lineWidth=3;
+ ctx.strokeRect(49,49,982,1282);
+
+ // Corner ornaments
+ ornament(100,105,48,theme.gold);
+ ornament(980,105,48,theme.gold);
+ ornament(100,1240,48,theme.gold);
+ ornament(980,1240,48,theme.gold);
+
+ // Hanging lights
+ if(selected==="royal"||selected==="luxury"){
+  drawLights();
+ }
+
+ // Fireworks
+ fireworks(170,290,95,theme.gold);
+ fireworks(900,290,100,theme.accent);
+ fireworks(175,1030,65,theme.accent);
+ fireworks(900,1030,65,theme.gold);
+
+ // Sparkles
+ for(let i=0;i<55;i++){
+  sparkle(75+rand(i+3)*930,170+rand(i+90)*1030,
+   5+rand(i+30)*13, i%2?theme.gold:"#ffffff");
+ }
+
+ // Decorative top
  ctx.textAlign="center";
- ctx.fillStyle="#f8df9a";
- ctx.font="bold 75px Arial";
- ctx.fillText("✦  ✧  ✦",540,180);
- ctx.font="bold 82px Arial";
- ctx.fillText("HAPPY NEW YEAR",540,360);
- ctx.font="bold 190px Arial";
- ctx.fillText("2027",540,590);
- ctx.font="70px Arial";
- ctx.fillText("🎉  ✨  🎉",540,720);
- ctx.fillStyle="#fff3d1";
- ctx.font="42px Arial";
- const message=document.getElementById("message").value;
- const words=message.split(/\s+/);
- let lines=[],line="";
- words.forEach(word=>{
-  let test=line?line+" "+word:word;
-  if(ctx.measureText(test).width>850){lines.push(line);line=word;}
-  else line=test;
+ ctx.fillStyle=theme.gold;
+ ctx.font="bold 38px Georgia";
+ ctx.fillText("✦ ✦ ✦  WELCOME  ✦ ✦ ✦",540,190);
+
+ // Main title
+ ctx.shadowColor=theme.gold;
+ ctx.shadowBlur=18;
+ ctx.fillStyle="#fff4cf";
+ ctx.font="bold 78px Georgia";
+ ctx.fillText("HAPPY NEW YEAR",540,440);
+ ctx.shadowBlur=0;
+
+ // Title line
+ line(210,480,870,480,theme.gold,4);
+
+ // Year
+ let yearGrad=ctx.createLinearGradient(250,500,830,760);
+ yearGrad.addColorStop(0,"#fff2b5");
+ yearGrad.addColorStop(.5,theme.gold);
+ yearGrad.addColorStop(1,"#fff9d8");
+ ctx.fillStyle=yearGrad;
+ ctx.font="bold 220px Georgia";
+ ctx.shadowColor=theme.gold;
+ ctx.shadowBlur=28;
+ ctx.fillText("2027",540,700);
+ ctx.shadowBlur=0;
+
+ // Message heading
+ ctx.fillStyle=theme.gold;
+ ctx.font="bold 42px Georgia";
+ ctx.fillText("BEST WISHES FOR YOU",540,795);
+
+ // Hindi message
+ ctx.fillStyle="#fff";
+ ctx.font="bold 38px Arial, sans-serif";
+ let words=message.split(/\s+/);
+ let lines=[];
+ let current="";
+ let maxWidth=850;
+
+ for(let word of words){
+  let test=current?current+" "+word:word;
+  if(ctx.measureText(test).width>maxWidth && current){
+   lines.push(current);
+   current=word;
+  }else{
+   current=test;
+  }
+ }
+ if(current)lines.push(current);
+ lines=lines.slice(0,5);
+
+ let startY=885;
+ lines.forEach((txt,i)=>{
+  ctx.fillText(txt,540,startY+i*58);
  });
- if(line)lines.push(line);
- lines.slice(0,5).forEach((l,i)=>ctx.fillText(l,540,830+i*65));
- ctx.font="bold 65px Arial";
- ctx.font="bold 28px Arial";
-ctx.fillStyle="#f7d77a";
-ctx.fillText("Made with ♥ JEEVAN DIGITAL CREATIONS",540,1290);
- return canvas;
+
+ // Name section
+ let nameY=Math.min(1190,startY+lines.length*58+75);
+ line(280,nameY-55,800,nameY-55,theme.gold,3);
+ ctx.fillStyle=theme.gold;
+ ctx.font="30px Georgia";
+ ctx.fillText("WITH BEST REGARDS",540,nameY);
+
+ ctx.fillStyle="#ffffff";
+ ctx.font="bold 54px Georgia";
+ ctx.fillText(name,540,nameY+75);
+
+ // Brand footer separator
+ line(155,1250,925,1250,theme.gold,3);
+
+ // Brand at bottom inside border
+ ctx.fillStyle=theme.gold;
+ ctx.font="bold 27px Arial";
+ ctx.fillText("Made with ♥ JEEVAN DIGITAL CREATIONS",540,1290);
+
+ // Extra luxury decorations
+ if(selected==="luxury"){
+  ornament(540,1080,45,theme.gold);
+ }
 }
+
+function choose(type,button){
+ selected=type;
+ document.querySelectorAll(".design").forEach(b=>b.classList.remove("active"));
+ button.classList.add("active");
+ draw();
+}
+
+document.getElementById("name").addEventListener("input",draw);
+document.getElementById("message").addEventListener("input",draw);
 
 function downloadCard(){
- const canvas=drawCard();
+ draw();
  const link=document.createElement("a");
- link.download="New-Year-2027-Card.png";
+ link.download="Jeevan-Digital-Creations-New-Year-2027.png";
  link.href=canvas.toDataURL("image/png");
  link.click();
 }
 
-function shareCard(){
- const text=encodeURIComponent(
- "✨ Happy New Year 2027! ✨\n"+
- document.getElementById("message").value+"\n"+
- document.getElementById("name").value
- );
- window.open("https://wa.me/?text="+text,"_blank");
+function shareWhatsApp(){
+ const name=document.getElementById("name").value.trim()||"आपका नाम";
+ const text="🎉 Happy New Year 2027 🎉\n\n"+name+
+ "\n\nआपको नववर्ष 2027 की हार्दिक शुभकामनाएं!\n\nMade with ♥ JEEVAN DIGITAL CREATIONS";
+ window.open("https://wa.me/?text="+encodeURIComponent(text),"_blank");
 }
 
-updatePreview();
+draw();
 </script>
+
 </body>
 </html>
