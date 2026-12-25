@@ -278,24 +278,24 @@ function draw(){
  ctx.fillStyle=bg;
  ctx.fillRect(0,0,1080,1350);
 
- /* FREE DESIGN */
- if(selected==="free"){
-  for(let i=0;i<55;i++){
-   let x=70+rand(i)*940;
-   let y=100+rand(i+100)*650;
-   star(x,y,5+rand(i+20)*10,i%2?t.gold:"#ffffff");
+/* FREE DESIGN */
+if(selected==="free"){
+  for(let i=0;i<35;i++){
+   let x=75+rand(i)*930;
+   let y=100+rand(i+100)*250;
+   star(x,y,4+rand(i+20)*7,i%2?t.gold:"#ffffff");
   }
-  firework(160,340,90,t.accent);
-  firework(920,340,90,t.gold);
- }
+  firework(160,340,75,t.accent);
+  firework(920,340,75,t.gold);
+}
 
  /* BASIC DESIGN */
  if(selected==="basic"){
   ctx.strokeStyle=t.gold;
   ctx.lineWidth=20;
-  ctx.strokeRect(75,75,930,1160);
+  ctx.strokeRect(75,75,930,1080);
   ctx.lineWidth=3;
-  ctx.strokeRect(105,105,870,1140);
+  ctx.strokeRect(105,105,870,1060);
 
   ornament(170,260,45,t.gold);
   ornament(910,260,45,t.gold);
