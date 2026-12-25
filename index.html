@@ -359,4 +359,137 @@ function draw(){
  ctx.fillText("HAPPY NEW YEAR",540,460);
  ctx.shadowBlur=0;
 
- line(200,
+ line(200,500,880,500,t.gold,4);
+
+ let yg=ctx.createLinearGradient(250,520,830,750);
+ yg.addColorStop(0,"#fff5c8");
+ yg.addColorStop(.5,t.gold);
+ yg.addColorStop(1,"#fff0ae");
+
+ ctx.fillStyle=yg;
+ ctx.font="bold 220px Georgia";
+ ctx.shadowColor=t.gold;
+ ctx.shadowBlur=25;
+ ctx.fillText("2027",540,720);
+ ctx.shadowBlur=0;
+
+ ctx.fillStyle=t.gold;
+ ctx.font="bold 36px Georgia";
+ ctx.fillText("BEST WISHES FOR YOU",540,790);
+
+ /* संदेश */
+ drawMessage(message);
+
+ /* नाम के लिए सुरक्षित जगह */
+ const nameY=1140;
+
+ line(300,nameY-45,780,nameY-45,t.gold,3);
+
+ ctx.fillStyle=t.gold;
+ ctx.font="28px Georgia";
+ ctx.fillText("WITH BEST REGARDS",540,nameY);
+
+ ctx.fillStyle="#ffffff";
+
+ let nameSize=48;
+ ctx.font="bold "+nameSize+"px Georgia";
+
+ while(ctx.measureText(name).width>800 && nameSize>25){
+  nameSize-=2;
+  ctx.font="bold "+nameSize+"px Georgia";
+ }
+
+ ctx.fillText(name,540,nameY+65);
+
+ /* ब्रांडिंग और बॉर्डर के बीच सुरक्षित दूरी */
+ line(200,1240,880,1240,t.gold,2);
+
+ ctx.fillStyle=t.gold;
+ ctx.font="bold 26px Arial";
+ ctx.fillText("Made with ♥ JEEVAN DIGITAL CREATIONS",540,1280);
+}
+
+function choose(type,button){
+ selected=type;
+
+ document.querySelectorAll(".design").forEach(b=>{
+  b.classList.remove("active");
+ });
+
+ button.classList.add("active");
+ draw();
+}
+
+document.getElementById("name").addEventListener("input",draw);
+document.getElementById("message").addEventListener("input",draw);
+
+function downloadCard(){
+ draw();
+
+ const a=document.createElement("a");
+ a.download="Jeevan-Digital-Creations-New-Year-2027.png";
+ a.href=canvas.toDataURL("image/png");
+ a.click();
+}
+
+async function shareWhatsApp(){
+ draw();
+
+ const name=document.getElementById("name").value.trim()||"आपका नाम";
+ const message=document.getElementById("message").value.trim();
+
+ const shareText=
+ "🎉 Happy New Year 2027 🎉\n\n"+
+ message+
+ "\n\nFrom: "+name+
+ "\n\nMade with ♥ JEEVAN DIGITAL CREATIONS";
+
+ function openWhatsAppText(){
+  window.open(
+   "https://wa.me/?text="+encodeURIComponent(shareText),
+   "_blank"
+  );
+ }
+
+ try{
+  const blob=await new Promise(resolve=>{
+   canvas.toBlob(resolve,"image/png");
+  });
+
+  if(!blob){
+   openWhatsAppText();
+   return;
+  }
+
+  const file=new File(
+   [blob],
+   "New-Year-2027.png",
+   {type:"image/png"}
+  );
+
+  if(
+   navigator.share &&
+   navigator.canShare &&
+   navigator.canShare({files:[file]})
+  ){
+   await navigator.share({
+    files:[file],
+    title:"Happy New Year 2027",
+    text:shareText
+   });
+  }else{
+   openWhatsAppText();
+  }
+
+ }catch(error){
+  if(error.name!=="AbortError"){
+   openWhatsAppText();
+  }
+ }
+}
+
+draw();
+</script>
+
+</body>
+</html>
