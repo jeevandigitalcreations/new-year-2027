@@ -196,7 +196,14 @@ function drawBorder(color){
  ctx.strokeRect(28,28,1024,1294);
 
  ctx.lineWidth=3;
- ctx.strokeRect(50,50,980,1250);
+
+ if(selected==="basic"){
+  ctx.strokeRect(50,50,980,1080);
+ }else if(selected==="luxury"){
+  ctx.strokeRect(50,50,980,1080);
+ }else{
+  ctx.strokeRect(50,50,980,1250);
+ }
 }
 
 function wrapText(text,maxWidth){
