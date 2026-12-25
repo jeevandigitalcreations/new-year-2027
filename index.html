@@ -190,20 +190,14 @@ function ornament(x,y,r,color){
  ctx.restore();
 }
 
+/* सभी कार्डों के लिए एक जैसा बॉर्डर */
 function drawBorder(color){
  ctx.strokeStyle=color;
  ctx.lineWidth=12;
  ctx.strokeRect(28,28,1024,1294);
 
  ctx.lineWidth=3;
-
- if(selected==="basic"){
-  ctx.strokeRect(50,50,980,1080);
- }else if(selected==="luxury"){
-  ctx.strokeRect(50,50,980,1080);
- }else{
-  ctx.strokeRect(50,50,980,1250);
- }
+ ctx.strokeRect(50,50,980,1250);
 }
 
 function wrapText(text,maxWidth){
@@ -286,7 +280,7 @@ function draw(){
  ctx.fillRect(0,0,1080,1350);
 
 /* FREE DESIGN */
-if(selected==="free"){
+ if(selected==="free"){
   for(let i=0;i<35;i++){
    let x=75+rand(i)*930;
    let y=100+rand(i+100)*250;
@@ -294,25 +288,24 @@ if(selected==="free"){
   }
   firework(160,340,75,t.accent);
   firework(920,340,75,t.gold);
-}
+ }
 
 /* BASIC DESIGN */
-if(selected==="basic"){
-  ctx.strokeStyle=t.gold;
-  ctx.lineWidth=20;
-  ctx.strokeRect(75,75,930,1020);
-
-  ctx.lineWidth=3;
-  ctx.strokeRect(105,105,870,1000);
-
+ if(selected==="basic"){
+  /* गोल्डन सजावट */
   ornament(170,260,45,t.gold);
   ornament(910,260,45,t.gold);
 
   firework(170,430,65,t.gold);
   firework(910,430,65,t.gold);
-}
 
- /* ROYAL DESIGN */
+  for(let i=0;i<12;i++){
+   star(115+rand(i)*70,570+rand(i+30)*420,5+rand(i+20)*7,t.gold);
+   star(895+rand(i+50)*70,570+rand(i+80)*420,5+rand(i+20)*7,t.accent);
+  }
+ }
+
+/* ROYAL DESIGN */
  if(selected==="royal"){
   ornament(540,260,90,t.gold);
   firework(150,380,75,t.accent);
@@ -327,25 +320,25 @@ if(selected==="basic"){
  }
 
 /* LUXURY DESIGN */
-if(selected==="luxury"){
-  ctx.strokeStyle=t.gold;
-  ctx.lineWidth=7;
-  ctx.strokeRect(70,70,940,1040);
-
-  ctx.lineWidth=2;
-  ctx.strokeRect(90,90,900,1000);
-
+ if(selected==="luxury"){
+  /* रॉयल पर्पल और गोल्डन सजावट */
   ornament(540,260,100,t.gold);
+  ornament(540,260,72,t.accent);
+
   firework(150,400,80,t.gold);
   firework(930,400,80,t.accent);
 
-  /* सितारे केवल बाहरी किनारों पर */
   for(let i=0;i<35;i++){
    star(105+rand(i)*90,350+rand(i+30)*400,5+rand(i+20)*7,t.gold);
    star(875+rand(i+50)*90,350+rand(i+80)*400,5+rand(i+20)*7,t.gold);
   }
-}
 
+  for(let i=0;i<8;i++){
+   ornament(150+i*110,1080,16,t.gold);
+  }
+ }
+
+ /* सभी डिजाइन में समान बॉर्डर */
  drawBorder(t.gold);
 
  ctx.textAlign="center";
@@ -385,10 +378,8 @@ if(selected==="luxury"){
  ctx.font="bold 36px Georgia";
  ctx.fillText("BEST WISHES FOR YOU",540,790);
 
- /* संदेश */
  drawMessage(message);
 
- /* नाम के लिए सुरक्षित जगह */
  const nameY=1140;
 
  line(300,nameY-45,780,nameY-45,t.gold,3);
@@ -409,7 +400,6 @@ if(selected==="luxury"){
 
  ctx.fillText(name,540,nameY+65);
 
- /* ब्रांडिंग और बॉर्डर के बीच सुरक्षित दूरी */
  line(200,1240,880,1240,t.gold,2);
 
  ctx.fillStyle=t.gold;
